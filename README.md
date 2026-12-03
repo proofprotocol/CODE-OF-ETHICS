@@ -6,7 +6,7 @@
 **Version:** 1.0  
 **Issued by:** Craig Thomas Ellrod  
 **Author:** Craig Ellrod  
-**Governance:** Proof Economy Standards Alliance (PESA)
+**Governance:** maintained by Craig Thomas Ellrod; the Proof Economy Standards Alliance (PESA) is planned and not yet formed
 
 > **Proof is not only a technical result. Proof is a relationship between a claim, evidence, a producer, a verifier, and a consumer who must decide whether reliance is justified.**
 
